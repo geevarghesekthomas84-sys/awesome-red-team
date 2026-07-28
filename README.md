@@ -302,6 +302,7 @@
 | [Commix](https://github.com/commixproject/commix) | Command injection exploiter |
 | [NoSQLMap](https://github.com/codingo/NoSQLMap) | NoSQL injection tool |
 | [JWT_Tool](https://github.com/ticarpi/jwt_tool) | JWT security testing toolkit |
+| [Darkmoon](https://github.com/ASCIT31/Dark-Moon) | Open source (GPL-3.0) autonomous AI penetration testing platform covering web, API, Active Directory and Kubernetes |
 | [WPScan](https://github.com/wpscanteam/wpscan) | WordPress security scanner |
 
 ---
